@@ -1,0 +1,34 @@
+﻿model,term,vif
+Model A,age_scaled,1.0861918757740803
+Model A,race__Black,1.0486302056009562
+Model A,"race__Other (American Indian/AK Native, Asian/Pacific Islander)",1.0188516280369873
+Model A,marital_status__Single (never married),1.0825418533681734
+Model A,marital_status__Divorced,1.0525546633369833
+Model A,marital_status__Widowed,1.0796248101004342
+Model A,marital_status__Separated,1.0141291081100539
+Model A,grade__2,2.2460247016312906
+Model A,grade__3,2.376249265314947
+Model A,grade__4,1.0413047565063005
+Model A,estrogen_status__Negative,1.4100066513776555
+Model A,progesterone_status__Negative,1.382314032968321
+Model A,overall_stage__IIB,1.357397388864952
+Model A,overall_stage__IIIA,1.3608554329363276
+Model A,overall_stage__IIIB,1.0405280977360882
+Model A,overall_stage__IIIC,1.2540199132177754
+Model B,age_scaled,1.0919492887653424
+Model B,tumor_size_scaled,1.105676802157472
+Model B,regional_nodes_examined_scaled,1.1306518860439767
+Model B,race__Black,1.048942059789722
+Model B,"race__Other (American Indian/AK Native, Asian/Pacific Islander)",1.0183753057297642
+Model B,marital_status__Single (never married),1.0832997724669395
+Model B,marital_status__Divorced,1.0520137239837775
+Model B,marital_status__Widowed,1.0797656476033404
+Model B,marital_status__Separated,1.014471195129366
+Model B,grade__2,2.2490140985264575
+Model B,grade__3,2.369953528702075
+Model B,grade__4,1.0423946058631983
+Model B,estrogen_status__Negative,1.4103813027517245
+Model B,progesterone_status__Negative,1.384485563564269
+Model B,n_stage__N2,1.1081516694283953
+Model B,n_stage__N3,1.3420826416022604
+Model B,a_stage__Distant,1.107167250291134

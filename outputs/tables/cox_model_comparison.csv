@@ -1,0 +1,3 @@
+﻿model,description,n,events,parameters,log_likelihood,partial_aic,partial_bic_events,concordance_index,likelihood_ratio_chi2,likelihood_ratio_p,ph_violating_terms_fdr,delta_beta_flagged_rows,large_deviance_rows
+Model A,Overall-stage-centred adjustment model,4024,616,16,-4697.640648473608,9427.281296947216,9498.053248363753,0.7363409674002347,442.6610697465949,4.0190237010844434e-84,2,0,17
+Model B,"Component model using tumour size, N stage and A stage",4024,616,17,-4688.593683068387,9411.187366136774,9486.382564516844,0.7377192048305704,460.7550005570374,3.4177329654722644e-87,2,0,15

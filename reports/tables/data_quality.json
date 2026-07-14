@@ -1,0 +1,36 @@
+{
+  "raw_shape": [
+    4024,
+    16
+  ],
+  "clean_shape": [
+    4024,
+    17
+  ],
+  "dropped_empty_columns": [
+    "Unnamed: 3"
+  ],
+  "duplicate_rows": 1,
+  "missing_by_column": {
+    "age": 0,
+    "race": 0,
+    "marital_status": 0,
+    "t_stage": 0,
+    "n_stage": 0,
+    "overall_stage": 0,
+    "differentiation": 0,
+    "a_stage": 0,
+    "tumor_size": 0,
+    "er_status": 0,
+    "pr_status": 0,
+    "nodes_examined": 0,
+    "nodes_positive": 0,
+    "survival_months": 0,
+    "status": 0,
+    "event": 0,
+    "node_ratio": 0
+  },
+  "invalid_survival_months_le_0": 0,
+  "invalid_node_positive_gt_examined": 0,
+  "invalid_event": 0
+}

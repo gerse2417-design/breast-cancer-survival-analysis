@@ -1,0 +1,7 @@
+﻿variable,q1,q3,iqr,lower_fence,upper_fence,outside_iqr_fence_n
+age,47.0,61.0,14.0,26.0,82.0,0
+survival_months,56.0,90.0,34.0,5.0,141.0,18
+tumor_size,16.0,38.0,22.0,-17.0,71.0,222
+regional_nodes_examined,9.0,19.0,10.0,-6.0,34.0,72
+regional_nodes_positive,1.0,5.0,4.0,-5.0,11.0,344
+node_positive_ratio,0.1034482758620689,0.5,0.3965517241379311,-0.4913793103448278,1.0948275862068968,0

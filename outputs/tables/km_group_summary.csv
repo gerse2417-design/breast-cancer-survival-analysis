@@ -1,0 +1,36 @@
+﻿analysis,source_column,group,n,events,censored,median_survival_months,at_risk_60_months,survival_probability_60_months,max_observed_months
+overall,all,All,4024,616,3408,,2758,0.8809784432056202,107
+t_stage,t_stage,T1,1603,157,1446,,1147,0.9217908647560649,107
+t_stage,t_stage,T2,1786,303,1483,,1205,0.8702411864493047,107
+t_stage,t_stage,T3,533,116,417,,344,0.8255158321656022,107
+t_stage,t_stage,T4,102,40,62,,62,0.7204638147679884,107
+n_stage,n_stage,N1,2732,270,2462,,1947,0.9245216182632774,107
+n_stage,n_stage,N2,820,165,655,,543,0.8471737628904755,107
+n_stage,n_stage,N3,472,181,291,,268,0.6888350905920191,107
+overall_stage,overall_stage,IIA,1305,96,1209,,956,0.9391683889595481,107
+overall_stage,overall_stage,IIB,1130,135,995,,787,0.9132251718346428,107
+overall_stage,overall_stage,IIIA,1050,184,866,,703,0.8668015572060003,107
+overall_stage,overall_stage,IIIB,67,20,47,,44,0.7872061567164177,107
+overall_stage,overall_stage,IIIC,472,181,291,,268,0.6888350905920191,107
+a_stage,a_stage,Regional,3932,581,3351,,2712,0.8860838823711602,107
+a_stage,a_stage,Distant,92,35,57,,46,0.662698453408368,107
+grade,grade_ordinal,Grade 1,543,39,504,,386,0.9498550550215333,107
+grade,grade_ordinal,Grade 2,2351,305,2046,,1647,0.9011003271056386,107
+grade,grade_ordinal,Grade 3,1111,263,848,,714,0.8098850436662437,107
+grade,grade_ordinal,Grade 4,19,9,10,,11,0.6271929824561405,102
+differentiation,differentiation,Well,543,39,504,,386,0.9498550550215333,107
+differentiation,differentiation,Moderate,2351,305,2046,,1647,0.9011003271056386,107
+differentiation,differentiation,Poor,1111,263,848,,714,0.8098850436662437,107
+differentiation,differentiation,Undifferentiated,19,9,10,,11,0.6271929824561405,102
+estrogen_status,estrogen_status,Positive,3755,508,3247,,2610,0.8987647173238479,107
+estrogen_status,estrogen_status,Negative,269,108,161,,148,0.6343007141275946,107
+progesterone_status,progesterone_status,Positive,3326,412,2914,,2326,0.9106310208386842,107
+progesterone_status,progesterone_status,Negative,698,204,494,,432,0.7404158649700637,107
+hormone_receptor_group,hormone_receptor_group,Positive/Positive,3299,406,2893,,2308,0.9111232758161762,107
+hormone_receptor_group,hormone_receptor_group,Positive/Negative,456,102,354,,302,0.8096646484930525,107
+hormone_receptor_group,hormone_receptor_group,Negative/Positive,27,6,21,,18,0.8474074074074078,107
+hormone_receptor_group,hormone_receptor_group,Negative/Negative,242,102,140,,130,0.6107685455049232,107
+age_group,age_group,<40,230,47,183,,148,0.8444228438308446,107
+age_group,age_group,40-49,1124,136,988,,787,0.9060220776697242,107
+age_group,age_group,50-59,1390,189,1201,,969,0.8897401235111437,107
+age_group,age_group,60-69,1280,244,1036,,854,0.8563967296137328,107

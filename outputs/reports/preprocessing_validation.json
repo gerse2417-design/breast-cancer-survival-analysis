@@ -1,0 +1,39 @@
+{
+  "before_shape": [
+    4024,
+    16
+  ],
+  "after_shape": [
+    4024,
+    22
+  ],
+  "rows_removed": 0,
+  "rows_modified": 0,
+  "duplicate_rows_detected_and_retained": 1,
+  "new_columns": [
+    "differentiation",
+    "grade_ordinal",
+    "event",
+    "node_positive_ratio",
+    "age_group",
+    "hormone_receptor_group"
+  ],
+  "validation": {
+    "rows": 4024,
+    "columns": 22,
+    "missing_required_columns": [],
+    "unexpected_categories": {},
+    "string_whitespace_issues": {},
+    "complete_duplicate_rows": 1,
+    "nonpositive_survival_months": 0,
+    "nonpositive_nodes_examined": 0,
+    "nodes_positive_gt_examined": 0,
+    "event_mismatch": 0,
+    "nonfinite_node_positive_ratio": 0,
+    "node_positive_ratio_mismatch": 0,
+    "hormone_receptor_group_mismatch": 0,
+    "age_group_mismatch": 0,
+    "grade_ordinal_missing": 0,
+    "passed": true
+  }
+}

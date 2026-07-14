@@ -1,0 +1,45 @@
+﻿variable,level,n,pct
+race,White,3413,84.81610337972167
+race,"Other (American Indian/AK Native, Asian/Pacific Islander)",320,7.952286282306163
+race,Black,291,7.231610337972167
+marital_status,Married (including common law),2643,65.68091451292247
+marital_status,Single (never married),615,15.283300198807156
+marital_status,Divorced,486,12.077534791252486
+marital_status,Widowed,235,5.8399602385685885
+marital_status,Separated,45,1.1182902584493042
+t_stage,T2,1786,44.38369781312127
+t_stage,T1,1603,39.835984095427435
+t_stage,T3,533,13.245526838966203
+t_stage,T4,102,2.5347912524850895
+n_stage,N1,2732,67.89264413518886
+n_stage,N2,820,20.37773359840954
+n_stage,N3,472,11.72962226640159
+overall_stage,IIA,1305,32.43041749502982
+overall_stage,IIB,1130,28.081510934393638
+overall_stage,IIIA,1050,26.093439363817097
+overall_stage,IIIC,472,11.72962226640159
+overall_stage,IIIB,67,1.6650099403578529
+differentiation,Moderately differentiated,2351,58.42445328031809
+differentiation,Poorly differentiated,1111,27.60934393638171
+differentiation,Well differentiated,543,13.49403578528827
+differentiation,Undifferentiated; anaplastic,19,0.4721669980119284
+grade_ordinal,2,2351,58.42445328031809
+grade_ordinal,3,1111,27.60934393638171
+grade_ordinal,1,543,13.49403578528827
+grade_ordinal,4,19,0.4721669980119284
+a_stage,Regional,3932,97.71371769383698
+a_stage,Distant,92,2.286282306163022
+estrogen_status,Positive,3755,93.31510934393638
+estrogen_status,Negative,269,6.684890656063618
+progesterone_status,Positive,3326,82.65407554671968
+progesterone_status,Negative,698,17.34592445328032
+hormone_receptor_group,Positive/Positive,3299,81.9831013916501
+hormone_receptor_group,Positive/Negative,456,11.332007952286283
+hormone_receptor_group,Negative/Negative,242,6.013916500994036
+hormone_receptor_group,Negative/Positive,27,0.6709741550695825
+age_group,50-59,1390,34.5427435387674
+age_group,60-69,1280,31.809145129224653
+age_group,40-49,1124,27.932405566600398
+age_group,<40,230,5.715705765407555
+status,Alive,3408,84.69184890656064
+status,Dead,616,15.308151093439363

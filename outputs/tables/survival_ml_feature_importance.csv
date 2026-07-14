@@ -1,0 +1,45 @@
+﻿model,feature,importance_type,importance,absolute_importance,importance_std
+Cox PH,grade_ordinal_4,standardized coefficient,1.6931717992357778,1.6931717992357778,
+Cox PH,n_stage_N3,standardized coefficient,1.24501193769501,1.24501193769501,
+Cox PH,grade_ordinal_3,standardized coefficient,0.9102938146339027,0.9102938146339027,
+Cox PH,n_stage_N2,standardized coefficient,0.676812647599424,0.676812647599424,
+Cox PH,estrogen_status_Positive,standardized coefficient,-0.6266161676416682,0.6266161676416682,
+Cox PH,"race_Other (American Indian/AK Native, Asian/Pacific Islander)",standardized coefficient,-0.6256907800787336,0.6256907800787336,
+Cox PH,progesterone_status_Positive,standardized coefficient,-0.5623142574710864,0.5623142574710864,
+Cox PH,grade_ordinal_2,standardized coefficient,0.5425450948897752,0.5425450948897752,
+Cox PH,race_White,standardized coefficient,-0.3348879031809875,0.3348879031809875,
+Cox PH,marital_status_Married (including common law),standardized coefficient,-0.24960346615694723,0.24960346615694723,
+Cox PH,age,standardized coefficient,0.20047610922882486,0.20047610922882486,
+Cox PH,a_stage_Regional,standardized coefficient,-0.17498603574781105,0.17498603574781105,
+Cox PH,marital_status_Widowed,standardized coefficient,-0.15334783387719994,0.15334783387719994,
+Cox PH,tumor_size,standardized coefficient,0.14322532939451837,0.14322532939451837,
+Cox PH,regional_nodes_examined,standardized coefficient,-0.1276283333251672,0.1276283333251672,
+Cox PH,marital_status_Single (never married),standardized coefficient,-0.10237393206221486,0.10237393206221486,
+Cox PH,marital_status_Separated,standardized coefficient,0.08405959191975648,0.08405959191975648,
+Penalized Cox,n_stage_N3,standardized coefficient,1.191821160930149,1.191821160930149,
+Penalized Cox,grade_ordinal_4,standardized coefficient,0.98776562890715,0.98776562890715,
+Penalized Cox,grade_ordinal_3,standardized coefficient,0.7015225267738894,0.7015225267738894,
+Penalized Cox,n_stage_N2,standardized coefficient,0.6356447966789615,0.6356447966789615,
+Penalized Cox,estrogen_status_Positive,standardized coefficient,-0.6261429143301197,0.6261429143301197,
+Penalized Cox,progesterone_status_Positive,standardized coefficient,-0.5588420887178887,0.5588420887178887,
+Penalized Cox,"race_Other (American Indian/AK Native, Asian/Pacific Islander)",standardized coefficient,-0.530058333831209,0.530058333831209,
+Penalized Cox,grade_ordinal_2,standardized coefficient,0.3363751768103542,0.3363751768103542,
+Penalized Cox,race_White,standardized coefficient,-0.2915727070938643,0.2915727070938643,
+Penalized Cox,marital_status_Married (including common law),standardized coefficient,-0.2328746501912435,0.2328746501912435,
+Penalized Cox,age,standardized coefficient,0.19382313045455857,0.19382313045455857,
+Penalized Cox,a_stage_Regional,standardized coefficient,-0.1544789111163849,0.1544789111163849,
+Penalized Cox,tumor_size,standardized coefficient,0.1532678799232241,0.1532678799232241,
+Penalized Cox,marital_status_Widowed,standardized coefficient,-0.11513425392868641,0.11513425392868641,
+Penalized Cox,regional_nodes_examined,standardized coefficient,-0.11491696386691863,0.11491696386691863,
+Penalized Cox,marital_status_Separated,standardized coefficient,0.085845581778694,0.085845581778694,
+Penalized Cox,marital_status_Single (never married),standardized coefficient,-0.07174036327820806,0.07174036327820806,
+Random Survival Forest,n_stage,training permutation concordance decrease,0.06852930562388336,0.06852930562388336,0.004170503107141546
+Random Survival Forest,age,training permutation concordance decrease,0.041480711594728235,0.041480711594728235,0.003639061552989861
+Random Survival Forest,tumor_size,training permutation concordance decrease,0.033223869462209676,0.033223869462209676,0.002624810501313911
+Random Survival Forest,progesterone_status,training permutation concordance decrease,0.030383324486678232,0.030383324486678232,0.0020374318876370005
+Random Survival Forest,grade_ordinal,training permutation concordance decrease,0.027674791564174916,0.027674791564174916,0.002499146732818775
+Random Survival Forest,regional_nodes_examined,training permutation concordance decrease,0.02739337083452007,0.02739337083452007,0.0009845518785751455
+Random Survival Forest,estrogen_status,training permutation concordance decrease,0.013574099906786463,0.013574099906786463,0.001914723118409493
+Random Survival Forest,marital_status,training permutation concordance decrease,0.011856446298645818,0.011856446298645818,0.0013098061797736458
+Random Survival Forest,race,training permutation concordance decrease,0.007038714365241705,0.007038714365241705,0.0008944697160318958
+Random Survival Forest,a_stage,training permutation concordance decrease,-4.36129307889388e-05,4.36129307889388e-05,0.000515182675018242
