@@ -1,0 +1,37 @@
+{
+  "random_state": 20260714,
+  "grouping": "full-record fingerprint; identical records kept in one split",
+  "features": [
+    "age",
+    "tumor_size",
+    "regional_nodes_examined",
+    "race",
+    "marital_status",
+    "n_stage",
+    "grade_ordinal",
+    "a_stage",
+    "estrogen_status",
+    "progesterone_status"
+  ],
+  "outcomes_excluded_from_features": [
+    "survival_months",
+    "event"
+  ],
+  "train_n": 3219,
+  "train_events": 493,
+  "test_n": 805,
+  "test_events": 123,
+  "duplicate_fingerprint_groups": 1,
+  "test_evaluated_once_after_tuning": true,
+  "penalized_best_params": {
+    "model__alphas": [
+      0.001
+    ],
+    "model__l1_ratio": 0.05
+  },
+  "rsf_best_params": {
+    "model__max_depth": 8,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 15
+  }
+}

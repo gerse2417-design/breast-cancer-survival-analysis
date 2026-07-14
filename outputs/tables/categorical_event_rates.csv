@@ -1,0 +1,45 @@
+﻿variable,level,n,events,event_rate_pct
+race,Black,291,73,25.085910652920962
+race,"Other (American Indian/AK Native, Asian/Pacific Islander)",320,33,10.3125
+race,White,3413,510,14.942865514210371
+marital_status,Divorced,486,90,18.51851851851852
+marital_status,Married (including common law),2643,358,13.545213772228529
+marital_status,Separated,45,15,33.33333333333333
+marital_status,Single (never married),615,104,16.910569105691057
+marital_status,Widowed,235,49,20.851063829787233
+t_stage,T1,1603,157,9.794135995009357
+t_stage,T2,1786,303,16.96528555431131
+t_stage,T3,533,116,21.76360225140713
+t_stage,T4,102,40,39.21568627450981
+n_stage,N1,2732,270,9.882869692532942
+n_stage,N2,820,165,20.121951219512198
+n_stage,N3,472,181,38.347457627118644
+overall_stage,IIA,1305,96,7.35632183908046
+overall_stage,IIB,1130,135,11.946902654867257
+overall_stage,IIIA,1050,184,17.523809523809526
+overall_stage,IIIB,67,20,29.850746268656714
+overall_stage,IIIC,472,181,38.347457627118644
+differentiation,Moderately differentiated,2351,305,12.973202892386219
+differentiation,Poorly differentiated,1111,263,23.672367236723673
+differentiation,Undifferentiated; anaplastic,19,9,47.368421052631575
+differentiation,Well differentiated,543,39,7.18232044198895
+grade_ordinal,1.0,543,39,7.18232044198895
+grade_ordinal,2.0,2351,305,12.973202892386219
+grade_ordinal,3.0,1111,263,23.672367236723673
+grade_ordinal,4.0,19,9,47.368421052631575
+a_stage,Distant,92,35,38.04347826086957
+a_stage,Regional,3932,581,14.776195320447611
+estrogen_status,Negative,269,108,40.14869888475837
+estrogen_status,Positive,3755,508,13.528628495339548
+progesterone_status,Negative,698,204,29.22636103151863
+progesterone_status,Positive,3326,412,12.38725195429946
+hormone_receptor_group,Negative/Negative,242,102,42.14876033057851
+hormone_receptor_group,Negative/Positive,27,6,22.22222222222222
+hormone_receptor_group,Positive/Negative,456,102,22.36842105263158
+hormone_receptor_group,Positive/Positive,3299,406,12.306759624128524
+age_group,40-49,1124,136,12.099644128113878
+age_group,50-59,1390,189,13.597122302158274
+age_group,60-69,1280,244,19.0625
+age_group,<40,230,47,20.434782608695652
+status,Alive,3408,0,0.0
+status,Dead,616,616,100.0

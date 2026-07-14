@@ -1,0 +1,7 @@
+﻿variable_pair,measure,value,interpretation
+tumor_size vs t_stage,Spearman rho,0.8953107349477173,Size and T stage overlap; not entered together.
+regional_nodes_positive vs node_positive_ratio,Spearman rho,0.6567440149561382,Numerator and ratio overlap; not entered together.
+regional_nodes_positive vs n_stage,Spearman rho,0.8214348207658003,Positive-node count and N stage overlap; Model B uses N stage only.
+node_positive_ratio vs n_stage,Spearman rho,0.6097839659790739,Node ratio and N stage overlap; Model B uses N stage only.
+differentiation vs grade,one-to-one mapping,1.0,Exact one-to-one mapping; models use grade only.
+a_stage vs overall_stage,Cramer's V,0.4256887086852671,Disease-extent information overlaps; variables are separated across models.

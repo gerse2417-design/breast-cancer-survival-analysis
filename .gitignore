@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python_packages/
+
+# Test, coverage, and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local plotting cache
+.matplotlib/
+
+# Data files are excluded from the public portfolio repository.
+# Keep only directory placeholders; obtain the public source data separately.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated/intermediate data
+data/interim/*
+!data/interim/.gitkeep
+
+# Reproducible binary model artefacts
+outputs/models/*.joblib
+
+# Backup of an unusable OneDrive .git placeholder, if present
+.git.onedrive-placeholder-backup/
